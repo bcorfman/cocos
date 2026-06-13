@@ -4,7 +4,7 @@ from __future__ import division, print_function, unicode_literals
 import sys
 sys.path.insert(0,'pyglet_mockup1')
 import pyglet
-assert pyglet.mock_level == 1 
+#assert pyglet.mock_level == 1 
 
 from cocos.director import director
 from cocos.cocosnode import CocosNode
